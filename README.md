@@ -2,7 +2,7 @@
 
   <!-- Animated Typing Header -->
   <a href="https://github.com/mostafaelshazly1">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Mostafa+El-Shazly+%F0%9F%91%8B;Computer+Engineering+Student+%40+Cairo+University;Hardware+Design+%7C+Low-Level+%7C+Software+Dev" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Mostafa+El-Shazly+%F0%9F%91%8B;Computer+Engineering+Student+%40+Cairo+University;Hardware+Design+%7C+Low-Level+%7C+Software+Dev" alt="Typing SVG" />
   </a>
 
   <!-- Hero Coding GIF -->
@@ -28,7 +28,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **Mostafa Hany Mohamed Elshazly** — 2nd-Year **Computer Engineering** student at the **Faculty of Engineering, Cairo University (CUFE)**.
+- 🎓 **Mostafa Hany Mohamed El-Shazly** — 2nd-Year **Computer Engineering** student at the **Faculty of Engineering, Cairo University (CUFE)**.
 - ⚙️ Passionate about bridging **Hardware & Digital Design** (Processors, FPGA, HDL, Assembly) with **Software Engineering** (Systems, Algorithms, Web, Databases).
 - 🤝 Love collaborating on hands-on engineering projects that solve real-world problems.
 - 📫 Reach me at: **mustafa.hany10@gmail.com**
