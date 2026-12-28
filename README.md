@@ -12,14 +12,14 @@
   <br/>
 
   <!-- Social & Contact Badges -->
-  <a href="https://www.linkedin.com/in/mostafa-elshazly1/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:mustafa.hany10@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
   <a href="https://github.com/mostafaelshazly1" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-mostafaelshazly1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/mostafa-elshazly1/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-mostafa--elshazly1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mustafa.hany10@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 
 </div>
@@ -35,41 +35,52 @@
 
 ---
 
-## 🛠️ Skills & Technologies
+## 🚀 Featured Projects
 
-### ⚙️ Hardware & Low-Level
-![ARM Assembly](https://img.shields.io/badge/ARM_Assembly-0091BD?style=for-the-badge&logo=arm&logoColor=white)
-![MIPS Assembly](https://img.shields.io/badge/MIPS_Assembly-4B5563?style=for-the-badge&logo=riscv&logoColor=white)
-![VHDL](https://img.shields.io/badge/VHDL-543978?style=for-the-badge&logo=amd&logoColor=white)
-![Verilog HDL](https://img.shields.io/badge/Verilog_HDL-1E3A8A?style=for-the-badge&logo=intel&logoColor=white)
-
-### 💻 Programming Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### 🌐 Web & Databases
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🔧 Tools & Version Control
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p align="center">
+  <a href="https://github.com/mostafaelshazly1/pipelined-processor">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=mostafaelshazly1&repo=pipelined-processor&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF" alt="pipelined-processor" />
+  </a>
+  <a href="https://github.com/hashemelhelo2827/ALU-on-FPGA">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=hashemelhelo2827&repo=ALU-on-FPGA&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF" alt="ALU-on-FPGA" />
+  </a>
+  <a href="https://github.com/nooribrahim06/Nursing_Assistant_Robot">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=nooribrahim06&repo=Nursing_Assistant_Robot&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF" alt="Nursing_Assistant_Robot" />
+  </a>
+  <a href="https://github.com/hashemelhelo2827/Restaurant-Order-Simulator">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=hashemelhelo2827&repo=Restaurant-Order-Simulator&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF" alt="Restaurant-Order-Simulator" />
+  </a>
+  <a href="https://github.com/hashemelhelo2827/TechSync">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=hashemelhelo2827&repo=TechSync&theme=github_dark&bg_color=0D1117&border_color=30363D&title_color=58A6FF" alt="TechSync" />
+  </a>
+</p>
 
 ---
 
-## 🚀 Featured Projects & Coursework
+## 🛠️ Tech Stack
 
-| Project | Tech / Domain | Description |
-| :--- | :--- | :--- |
-| [**Pipelined Processor**](https://github.com/mostafaelshazly1/pipelined-processor) | `VHDL` • Computer Architecture | 6-stage pipelined RISC processor with a Von Neumann architecture. |
-| [**ALU on FPGA**](https://github.com/hashemelhelo2827/ALU-on-FPGA) | `Verilog` • Digital Design | 8-bit Arithmetic Logic Unit implemented in Verilog and deployed on an Intel DE10-Lite FPGA with 7-segment display output. |
-| [**Nursing Assistant Robot**](https://github.com/nooribrahim06/Nursing_Assistant_Robot) | `Assembly` • Embedded / Robotics | Assembly-programmed nursing assistant robot built with teammates. |
-| [**Restaurant Order Simulator**](https://github.com/hashemelhelo2827/Restaurant-Order-Simulator) | `C++` • Data Structures | Discrete-event restaurant simulation in C++ using custom hand-built data structures (no STL containers). |
-| [**TechSync**](https://github.com/hashemelhelo2827/TechSync) | `JavaScript` • `React` • PERN | Maintenance-services marketplace supporting repair booking, bidding, escrow payments, invoicing, and reviews. |
+### Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,python,js" alt="Programming Languages" />
+</p>
+
+### Hardware & Low-Level
+<p align="left">
+  <img src="https://img.shields.io/badge/VHDL-7A3E9D?style=for-the-badge&logoColor=white" alt="VHDL" />
+  <img src="https://img.shields.io/badge/Verilog_HDL-1E3A8A?style=for-the-badge&logoColor=white" alt="Verilog HDL" />
+  <img src="https://img.shields.io/badge/ARM_Assembly-0091BD?style=for-the-badge&logo=arm&logoColor=white" alt="ARM Assembly" />
+  <img src="https://img.shields.io/badge/MIPS_Assembly-4B5563?style=for-the-badge&logoColor=white" alt="MIPS Assembly" />
+</p>
+
+### Web Stack
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react" alt="Web Stack" />
+</p>
+
+### Databases & Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,git,github" alt="Databases and Tools" />
+</p>
 
 ---
 
