@@ -3,10 +3,6 @@
   <!-- Animated Typing Header -->
   <a href="https://github.com/mostafaelshazly1"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Mostafa+El-Shazly+%F0%9F%91%8B;Computer+Engineering+Student+%40+Cairo+University;Hardware+Design+%7C+Low-Level+%7C+Software+Dev" alt="Typing SVG" /></a>
 
-  <!-- Hero Coding GIF -->
-  <img src="https://media.giphy.com/media/dqINnqA7Vhx3XbVe8z/giphy.gif" width="420" alt="Mr. Robot Coding GIF" />
-
-  <br/>
   <br/>
 
   <!-- Social & Contact Badges -->
