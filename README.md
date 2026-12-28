@@ -123,9 +123,7 @@
   <img src="https://raw.githubusercontent.com/mostafaelshazly1/mostafaelshazly1/output/github-languages.svg" width="49%" alt="Top Languages" />
 </p>
 
----
-
-## 🐍 Contribution Snake
+<br/>
 
 <div align="center">
   <picture>
