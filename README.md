@@ -49,20 +49,70 @@
 
 ### Databases & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,git,github" alt="Databases and Tools" />
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,visualstudio" alt="Databases and Tools" />
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Quartus-0071C5?style=for-the-badge&logo=intel&logoColor=white" alt="Intel Quartus" />
+  <img src="https://img.shields.io/badge/ModelSim-1F2937?style=for-the-badge&logoColor=white" alt="ModelSim" />
 </p>
 
 ---
 
-## 🚀 Featured Projects & Coursework
+## 🚀 Featured Projects
 
-| Project | Tech / Domain | Description |
-| :--- | :--- | :--- |
-| [**Pipelined Processor**](https://github.com/mostafaelshazly1/pipelined-processor) | `VHDL` • Computer Architecture | 6-stage pipelined RISC processor with a Von Neumann architecture. |
-| [**ALU on FPGA**](https://github.com/hashemelhelo2827/ALU-on-FPGA) | `Verilog` • Digital Design | 8-bit Arithmetic Logic Unit implemented in Verilog and deployed on an Intel DE10-Lite FPGA with 7-segment display output. |
-| [**Nursing Assistant Robot**](https://github.com/nooribrahim06/Nursing_Assistant_Robot) | `Assembly` • Embedded / Robotics | Assembly-programmed nursing assistant robot built with teammates. |
-| [**Restaurant Order Simulator**](https://github.com/hashemelhelo2827/Restaurant-Order-Simulator) | `C++` • Data Structures | Discrete-event restaurant simulation in C++ using custom hand-built data structures (no STL containers). |
-| [**TechSync**](https://github.com/hashemelhelo2827/TechSync) | `JavaScript` • `React` • PERN | Maintenance-services marketplace supporting repair booking, bidding, escrow payments, invoicing, and reviews. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mostafaelshazly1/pipelined-processor">Pipelined Von-Neumann Processor</a></h3>
+      <p>A 6-stage pipelined RISC processor with a Von Neumann architecture written in VHDL, designed and simulated for FPGA implementation.</p>
+      <p>
+        <img src="https://img.shields.io/badge/VHDL-5B6982?style=flat-square" alt="VHDL" />
+        <img src="https://img.shields.io/badge/Quartus-0071C5?style=flat-square" alt="Quartus" />
+        <img src="https://img.shields.io/badge/ModelSim-1F2937?style=flat-square" alt="ModelSim" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/hashemelhelo2827/ALU-on-FPGA">ALU on FPGA</a></h3>
+      <p>An 8-bit Arithmetic Logic Unit implemented in Verilog HDL and deployed on an Intel DE10-Lite FPGA with 7-segment display output.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Verilog-1E3A8A?style=flat-square" alt="Verilog" />
+        <img src="https://img.shields.io/badge/FPGA-0071C5?style=flat-square" alt="FPGA" />
+        <img src="https://img.shields.io/badge/Quartus-0071C5?style=flat-square" alt="Quartus" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/nooribrahim06/Nursing_Assistant_Robot">Nursing Assistant Robot</a></h3>
+      <p>A collaborative embedded systems and robotics project programmed in Assembly to assist in nursing and healthcare workflows.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Assembly-4B5563?style=flat-square" alt="Assembly" />
+        <img src="https://img.shields.io/badge/Embedded-0F766E?style=flat-square" alt="Embedded" />
+        <img src="https://img.shields.io/badge/Robotics-7C3AED?style=flat-square" alt="Robotics" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/hashemelhelo2827/Restaurant-Order-Simulator">Restaurant Order Simulator</a></h3>
+      <p>A discrete-event restaurant simulation in C++ built with custom hand-crafted data structures and no STL containers.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+        <img src="https://img.shields.io/badge/Data_Structures-16A34A?style=flat-square" alt="Data Structures" />
+        <img src="https://img.shields.io/badge/OOP-0891B2?style=flat-square" alt="OOP" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/hashemelhelo2827/TechSync">TechSync</a></h3>
+      <p>A PERN-stack maintenance-services marketplace enabling users to post or book repairs, submit bids, pay via escrow, generate invoices, and leave reviews.</p>
+      <p>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/PERN_Stack-0D9488?style=flat-square" alt="PERN Stack" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
