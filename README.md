@@ -28,7 +28,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 **Mostafa Hany Mohamed El-Shazly** — 2nd-Year **Computer Engineering** student at the **Faculty of Engineering, Cairo University (CUFE)**.
+- 🎓 **Mostafa Hany Mohamed Elshazly** — 2nd-Year **Computer Engineering** student at the **Faculty of Engineering, Cairo University (CUFE)**.
 - ⚙️ Passionate about bridging **Hardware & Digital Design** (Processors, FPGA, HDL, Assembly) with **Software Engineering** (Systems, Algorithms, Web, Databases).
 - 🤝 Love collaborating on hands-on engineering projects that solve real-world problems.
 - 📫 Reach me at: **mustafa.hany10@gmail.com**
