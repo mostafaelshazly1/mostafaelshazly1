@@ -135,16 +135,16 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mostafaelshazly1/mostafaelshazly1/output/github-activity.svg" width="49%" alt="GitHub Activity" />
-  <img src="https://raw.githubusercontent.com/mostafaelshazly1/mostafaelshazly1/output/github-languages.svg" width="49%" alt="Top Languages" />
+  <img src="https://raw.githubusercontent.com/mostafaelshazly1/mostafaelshazly1/output/github-activity.svg?v=2" width="49%" alt="GitHub Activity" />
+  <img src="https://raw.githubusercontent.com/mostafaelshazly1/mostafaelshazly1/output/github-languages.svg?v=2" width="49%" alt="Top Languages" />
 </p>
 
 <br/>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mostafaelshazly1/mostafaelshazly1/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mostafaelshazly1/mostafaelshazly1/output/github-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/mostafaelshazly1/mostafaelshazly1/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mostafaelshazly1/mostafaelshazly1/output/github-snake-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mostafaelshazly1/mostafaelshazly1/output/github-snake.svg?v=2" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/mostafaelshazly1/mostafaelshazly1/output/github-snake.svg?v=2" />
   </picture>
 </div>
