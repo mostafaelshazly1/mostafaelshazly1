@@ -118,13 +118,22 @@
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/hashemelhelo2827/TechSync">TechSync</a></h3>
       <p>A PERN-stack maintenance-services marketplace enabling users to post or book repairs, submit bids, pay via escrow, generate invoices, and leave reviews.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
         <img src="https://img.shields.io/badge/PERN_Stack-0D9488?style=flat-square" alt="PERN Stack" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mostafaelshazly1/SVD-Vault">SVD-Vault (Research Day 15)</a></h3>
+      <p>A lightweight medical image encryption and tamper-detection suite built with Singular Value Decomposition (SVD), SHA-256 QIM signatures, and a CustomTkinter dark UI.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+        <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
       </p>
     </td>
   </tr>
