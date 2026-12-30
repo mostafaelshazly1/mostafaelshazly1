@@ -68,6 +68,17 @@
       </p>
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/mostafaelshazly1/Computer-Architecture-Projects">Computer Architecture Projects</a></h3>
+      <p>Synthesizable VHDL &amp; FPGA designs including a 16-bit ALU, generic n-bit ALSU, dual-port register file, 10-floor SCAN elevator controller, and timed FSMs.</p>
+      <p>
+        <img src="https://img.shields.io/badge/VHDL-5B6982?style=flat-square" alt="VHDL" />
+        <img src="https://img.shields.io/badge/FPGA-0071C5?style=flat-square" alt="FPGA" />
+        <img src="https://img.shields.io/badge/ModelSim-1F2937?style=flat-square" alt="ModelSim" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/hashemelhelo2827/ALU-on-FPGA">ALU on FPGA</a></h3>
       <p>An 8-bit Arithmetic Logic Unit implemented in Verilog HDL and deployed on an Intel DE10-Lite FPGA with 7-segment display output.</p>
       <p>
@@ -76,8 +87,6 @@
         <img src="https://img.shields.io/badge/Quartus-0071C5?style=flat-square" alt="Quartus" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/nooribrahim06/Nursing_Assistant_Robot">Nursing Assistant Robot</a></h3>
       <p>A collaborative embedded systems and robotics project programmed in Assembly to assist in nursing and healthcare workflows.</p>
@@ -85,6 +94,17 @@
         <img src="https://img.shields.io/badge/Assembly-4B5563?style=flat-square" alt="Assembly" />
         <img src="https://img.shields.io/badge/Embedded-0F766E?style=flat-square" alt="Embedded" />
         <img src="https://img.shields.io/badge/Robotics-7C3AED?style=flat-square" alt="Robotics" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/mostafaelshazly1/Flowchart">Flowchart Designer &amp; Simulator</a></h3>
+      <p>An Object-Oriented C++ flowchart designer, simulator, step-by-step debugger, and C++ code generator built with CMUgraphicsLib.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+        <img src="https://img.shields.io/badge/OOP-16A34A?style=flat-square" alt="OOP" />
+        <img src="https://img.shields.io/badge/CMUgraphics-0891B2?style=flat-square" alt="CMUgraphics" />
       </p>
     </td>
     <td width="50%" valign="top">
